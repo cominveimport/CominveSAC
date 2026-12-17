@@ -38,3 +38,7 @@ yarn-error.log*
 
 # Local Netlify folder
 .netlify
+
+# Local Claude Code configuration
+.claude/settings.local.json
+.claude/hooks/config/hooks-config.local.json
